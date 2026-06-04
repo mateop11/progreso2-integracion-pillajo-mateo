@@ -1,0 +1,1 @@
+2026-06-04 13:47:16 | idCita=SIN_ID | motivo=idCita es obligatorio. | correo es obligatorio. | valor debe ser mayor a 0. | payload={"idCita":"","paciente":"Ana Torres","correo":"","especialidad":"Cardiologia","fechaCita":"2026-06-15","sede":"Centro Norte","valor":0}

@@ -1,0 +1,1 @@
+2026-06-04 13:46:52 | consumidor=NOTIFICACIONES | payload={"idCita":"CITA-1002","paciente":"Ana Torres","correo":"ana.torres@email.com","especialidad":"Cardiologia","fechaCita":"2026-06-15","sede":"Centro Norte","tipoEvento":"CITA_CONFIRMADA"}
